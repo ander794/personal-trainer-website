@@ -67,9 +67,9 @@ export default function Header() {
             setIsOpen(false);
           }}
           className="flex items-center gap-2.5 text-xl font-bold tracking-tight text-warm-dark"
-          aria-label="Dóri Trainer - Home"
+          aria-label="Dori Hajdu - Home"
         >
-          {/* Icon mark — abstract figure with raised arms */}
+          {/* Icon mark — hammerhead shark */}
           <svg
             width="34"
             height="34"
@@ -79,54 +79,52 @@ export default function Header() {
             className="shrink-0"
             aria-hidden="true"
           >
-            {/* Head */}
-            <circle cx="17" cy="7.5" r="3.5" className="text-primary" fill="currentColor" />
-            {/* Body — tapered torso */}
+            {/* Shark body — torpedo shape */}
             <path
-              d="M14.5 14 L17 26 L19.5 14 Z"
+              d="M6 17 C6 13 10 10.5 18 12 L27 14 L27 20 L18 22 C10 23.5 6 21 6 17 Z"
               className="text-primary"
               fill="currentColor"
             />
-            {/* Left arm raised */}
-            <path
-              d="M14.5 14 C12.5 12, 9 8, 7 6"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="round"
+            {/* Hammerhead (cephalofoil) — distinctive flat T-shaped head */}
+            <rect
+              x="25"
+              y="10"
+              width="9"
+              height="14"
+              rx="2"
               className="text-primary"
+              fill="currentColor"
             />
-            {/* Right arm raised */}
+            {/* Dorsal fin */}
             <path
-              d="M19.5 14 C21.5 12, 25 8, 27 6"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="round"
-              className="text-primary"
+              d="M15 12 L12 3 L21 12 Z"
+              className="text-accent"
+              fill="currentColor"
             />
-            {/* Left spark */}
-            <circle cx="5.5" cy="4.5" r="1.5" className="text-accent" fill="currentColor" />
-            {/* Right spark */}
-            <circle cx="28.5" cy="4.5" r="1.5" className="text-accent" fill="currentColor" />
-            {/* Left leg */}
+            {/* Caudal fin upper lobe */}
             <path
-              d="M15.5 24 L11 32"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="round"
+              d="M7 15 L1 8 L6 17 Z"
               className="text-primary"
+              fill="currentColor"
             />
-            {/* Right leg */}
+            {/* Caudal fin lower lobe */}
             <path
-              d="M18.5 24 L23 32"
-              stroke="currentColor"
-              strokeWidth="2.5"
-              strokeLinecap="round"
+              d="M7 19 L1 26 L6 17 Z"
               className="text-primary"
+              fill="currentColor"
             />
+            {/* Pectoral fin */}
+            <path
+              d="M18 21 L15 30 L23 21 Z"
+              className="text-accent"
+              fill="currentColor"
+            />
+            {/* Eye */}
+            <circle cx="30.5" cy="16.5" r="1" fill="white" />
           </svg>
           <span>
-            <span className="text-primary">D</span>óri
-            <span className="ml-1 font-light text-muted">Trainer</span>
+            <span className="text-primary">D</span>ori
+            <span className="ml-1 font-light text-muted">Hajdu</span>
           </span>
         </a>
 
