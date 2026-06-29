@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Instagram, Facebook, type LucideIcon } from "lucide-react";
+import {  type LucideIcon } from "lucide-react";
 
 function ThreadsIcon({ className }: { className?: string }) {
   return (
@@ -26,18 +26,10 @@ const SOCIAL_LINKS: SocialLink[] = [
   {
     key: "instagram",
     envKey: "NEXT_PUBLIC_INSTAGRAM_URL",
-    Icon: Instagram,
-  },
-  {
-    key: "facebook",
-    envKey: "NEXT_PUBLIC_FACEBOOK_URL",
-    Icon: Facebook,
-  },
-  {
-    key: "threads",
-    envKey: "NEXT_PUBLIC_THREADS_URL",
-    Icon: ThreadsIcon,
-  },
+    Icon: ({ className }: { className?: string }) => (
+      <img src="/instagram.svg" alt="Instagram" className={className} />
+    ),
+  }
 ];
 
 export default function SocialMedia() {
