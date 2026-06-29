@@ -1,10 +1,10 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Sparkles, Wind, Dumbbell, StretchHorizontal } from "lucide-react";
+import { Gem, Feather, Shield, Maximize2 } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
 
-const ICONS = [Sparkles, Wind, Dumbbell, StretchHorizontal];
+const ICONS = [Gem, Feather, Shield, Maximize2];
 
 export default function WhyChooseMe() {
   const t = useTranslations("whyMe");

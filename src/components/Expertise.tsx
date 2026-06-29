@@ -1,10 +1,10 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Flame, Trophy, Move, Baby, Award } from "lucide-react";
+import { Zap, Trophy, Waves, Heart, Award } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
 
-const AREA_ICONS = [Flame, Trophy, Move, Baby];
+const AREA_ICONS = [Zap, Trophy, Waves, Heart];
 
 export default function Expertise() {
   const t = useTranslations("expertise");
@@ -77,12 +77,12 @@ export default function Expertise() {
                 <div
                   className={`group relative flex h-full flex-col rounded-2xl border p-6 transition-all hover:shadow-lg ${
                     area.badge
-                      ? "border-secondary bg-secondary-light/20 hover:border-secondary hover:shadow-secondary/10"
+                      ? "border-primary-lighter bg-primary-lighter/20 hover:border-primary-light hover:shadow-primary/5"
                       : "border-border bg-warm-white hover:border-primary-light hover:shadow-primary/5"
                   }`}
                 >
                   {area.badge && (
-                    <div className="mb-3 inline-flex items-center gap-1.5 self-start rounded-full bg-secondary/15 px-3 py-1 text-xs font-semibold text-secondary">
+                    <div className="mb-3 inline-flex items-center gap-1.5 self-start rounded-full bg-primary-lighter px-3 py-1 text-xs font-semibold text-warm-dark">
                       <Award size={14} aria-hidden="true" />
                       {area.badge}
                     </div>
@@ -91,7 +91,7 @@ export default function Expertise() {
                   <div
                     className={`flex h-11 w-11 items-center justify-center rounded-xl ${
                       area.badge
-                        ? "bg-secondary/15 text-secondary"
+                        ? "bg-primary-lighter text-warm-dark"
                         : "bg-primary-lighter/60 text-primary"
                     }`}
                   >

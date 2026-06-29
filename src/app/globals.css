@@ -1,29 +1,23 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-background: #faf6f0;
-  --color-foreground: #2a2522;
-  --color-primary: #bf5030;
-  --color-primary-light: #e0714e;
-  --color-primary-lighter: #f2b8a0;
-  --color-secondary: #3d8f52;
-  --color-secondary-light: #7ecc8a;
-  --color-accent: #d14425;
-  --color-warm-white: #faf6f0;
-  --color-warm-gray: #f0e9de;
-  --color-warm-dark: #1f1b18;
-  --color-muted: #6e6560;
-  --color-border: #ddd2c4;
+  --color-background: #ffffff;
+  --color-foreground: #2d2926;
+  --color-primary: #2d2926;
+  --color-primary-light: #4a4540;
+  --color-primary-lighter: #dee5d4;
+  --color-secondary: #dee5d4;
+  --color-secondary-light: #e8ede3;
+  --color-accent: #1c1a17;
+  --color-warm-white: #ffffff;
+  --color-warm-gray: #edf1e8;
+  --color-warm-dark: #2d2926;
+  --color-muted: #7c786f;
+  --color-border: #cad3be;
 
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
-}
-
-@font-face {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-script: var(--font-great-vibes), cursive;
 }
 
 html {
@@ -38,6 +32,16 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
 ::selection {
   background-color: var(--color-primary-lighter);
   color: var(--color-warm-dark);
@@ -47,10 +51,4 @@ body {
   outline: 2px solid var(--color-primary);
   outline-offset: 2px;
   border-radius: 4px;
-}
-
-@layer base {
-  * {
-    box-sizing: border-box;
-  }
 }

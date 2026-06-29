@@ -69,62 +69,36 @@ export default function Header() {
           className="flex items-center gap-2.5 text-xl font-bold tracking-tight text-warm-dark"
           aria-label="Dori Hajdu - Home"
         >
-          {/* Icon mark — hammerhead shark */}
+          {/* Icon mark — elegant figure with botanical accents */}
           <svg
             width="34"
-            height="34"
-            viewBox="0 0 34 34"
+            height="36"
+            viewBox="0 0 34 36"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
             className="shrink-0"
             aria-hidden="true"
           >
-            {/* Shark body — torpedo shape */}
-            <path
-              d="M6 17 C6 13 10 10.5 18 12 L27 14 L27 20 L18 22 C10 23.5 6 21 6 17 Z"
-              className="text-primary"
-              fill="currentColor"
-            />
-            {/* Hammerhead (cephalofoil) — distinctive flat T-shaped head */}
-            <rect
-              x="25"
-              y="10"
-              width="9"
-              height="14"
-              rx="2"
-              className="text-primary"
-              fill="currentColor"
-            />
-            {/* Dorsal fin */}
-            <path
-              d="M15 12 L12 3 L21 12 Z"
-              className="text-accent"
-              fill="currentColor"
-            />
-            {/* Caudal fin upper lobe */}
-            <path
-              d="M7 15 L1 8 L6 17 Z"
-              className="text-primary"
-              fill="currentColor"
-            />
-            {/* Caudal fin lower lobe */}
-            <path
-              d="M7 19 L1 26 L6 17 Z"
-              className="text-primary"
-              fill="currentColor"
-            />
-            {/* Pectoral fin */}
-            <path
-              d="M18 21 L15 30 L23 21 Z"
-              className="text-accent"
-              fill="currentColor"
-            />
-            {/* Eye */}
-            <circle cx="30.5" cy="16.5" r="1" fill="white" />
+            {/* Head */}
+            <circle cx="17" cy="6.5" r="3" fill="currentColor" className="text-warm-dark" />
+            {/* Spine */}
+            <line x1="17" y1="9.5" x2="17" y2="22" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="text-warm-dark" />
+            {/* Left arm */}
+            <path d="M17 14 C14 11.5 10 9 8 7.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="text-warm-dark" />
+            {/* Right arm */}
+            <path d="M17 14 C20 11.5 24 9 26 7.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="text-warm-dark" />
+            {/* Left leg */}
+            <path d="M16 22 L12.5 31" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="text-warm-dark" />
+            {/* Right leg */}
+            <path d="M18 22 L21.5 31" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className="text-warm-dark" />
+            {/* Sage leaf — left */}
+            <ellipse cx="7" cy="6.5" rx="2.2" ry="3.2" fill="currentColor" transform="rotate(-35 7 6.5)" className="text-primary-lighter" />
+            {/* Sage leaf — right */}
+            <ellipse cx="27" cy="6.5" rx="2.2" ry="3.2" fill="currentColor" transform="rotate(35 27 6.5)" className="text-primary-lighter" />
           </svg>
-          <span>
-            <span className="text-primary">D</span>ori
-            <span className="ml-1 font-light text-muted">Hajdu</span>
+          <span className="flex items-baseline gap-1.5">
+            <span className="font-script text-2xl leading-none text-warm-dark">Dori</span>
+            <span className="font-sans text-[10px] font-light tracking-[0.18em] uppercase text-muted">Hajdu</span>
           </span>
         </a>
 
